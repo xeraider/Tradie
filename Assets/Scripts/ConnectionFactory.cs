@@ -35,6 +35,7 @@ public class ConnectionFactory : MonoBehaviour {
 
         //creates connection
         GameObject connectionObject = GameObject.Instantiate(prefab, pos, pipeOrientation);
+        connectionObject.transform.SetParent(transform, true);
         Connection c = connectionObject.GetComponent<Connection>();
 
         //adds connections to the terminals

@@ -45,6 +45,7 @@ public class TerminalManager : MonoBehaviour
 
             //creates the terminal
             GameObject terminalObject = Instantiate(_terminalPrefab, pos, Quaternion.identity);
+            terminalObject.transform.SetParent(transform, true);
             Terminal terminal = terminalObject.GetComponent<Terminal>();
             terminal.SetUp(gridX, gridY, t.connectionLimit);
 
